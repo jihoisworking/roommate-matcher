@@ -1,0 +1,7 @@
+state*.json
+*.log
+LINK.txt
+tools_cloudflared/
+tools_ngrok/
+ngrok_domain.txt
+shots/
